@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mohd Sahaf Khan – Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Mohd Sahaf Khan, a BCA student at Amity University Lucknow. It shows his about section, education, volunteer experience, skills and contact links. Clean single-page layout, also known as a student resume site or personal landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Literata:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14232b; --paper:#f4f7f6; --card:#ffffff; --teal:#1f6f78; --gold:#e8a317; --mist:#dce7e4; --muted:#51656c;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--ink:#e8f0ee; --paper:#101b20; --card:#172830; --teal:#5cc0c9; --gold:#f2b73c; --mist:#25393f; --muted:#a3b6bb;}
+}
+:root[data-theme="dark"]{--ink:#e8f0ee; --paper:#101b20; --card:#172830; --teal:#5cc0c9; --gold:#f2b73c; --mist:#25393f; --muted:#a3b6bb;}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Literata",Georgia,serif;line-height:1.7;font-size:1.05rem}
+h1,h2,h3{font-family:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;line-height:1.1;margin:0}
+a{color:var(--teal)}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 1.25rem}
+header.hero{padding:4.5rem 0 3.5rem;border-bottom:1px solid var(--mist)}
+.hero h1{font-size:clamp(2.6rem,9vw,5.2rem);font-weight:800;letter-spacing:-.02em}
+.hero h1 span{display:inline;background:linear-gradient(transparent 62%,var(--gold) 62%,var(--gold) 92%,transparent 92%)}
+.hero p.role{font-size:1.25rem;margin:1.25rem 0 .25rem;max-width:34rem}
+.hero p.loc{color:var(--muted);margin:0 0 1.75rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.7rem 1.2rem;border-radius:6px;text-decoration:none;font-family:"Bricolage Grotesque",Arial,sans-serif;font-weight:700}
+.btn.main{background:var(--ink);color:var(--paper)}
+.btn.alt{border:2px solid var(--ink);color:var(--ink)}
+section{padding:3rem 0;border-bottom:1px solid var(--mist)}
+section h2{font-size:1.9rem;margin-bottom:1.25rem}
+.about p{max-width:42rem;margin:0 0 1rem}
+.entry{display:grid;grid-template-columns:11rem 1fr;gap:.5rem 2rem;margin-bottom:2rem}
+.entry .when{color:var(--muted);font-size:.95rem}
+.entry h3{font-size:1.25rem;margin-bottom:.15rem}
+.entry .org{color:var(--teal);font-weight:500;margin:0 0 .5rem}
+.entry p{margin:0;max-width:38rem}
+.tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+.tags li{background:var(--card);border:1px solid var(--mist);border-radius:999px;padding:.4rem 1rem;font-family:"Bricolage Grotesque",Arial,sans-serif;font-weight:500}
+.tags.top li{border-color:var(--gold);border-width:2px}
+.sub{color:var(--muted);margin:1.5rem 0 .75rem;font-size:.95rem}
+.edu li{margin-bottom:.6rem}
+.edu{list-style:none;padding:0;margin:0}
+.edu b{font-family:"Bricolage Grotesque",Arial,sans-serif}
+footer{padding:2.5rem 0 3rem;color:var(--muted);font-size:.95rem}
+.contact a{font-size:1.15rem;word-break:break-all}
+@media (max-width:640px){.entry{grid-template-columns:1fr}header.hero{padding-top:3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <h1><span>Mohd Sahaf Khan</span></h1>
+    <p class="role">Tech learner and BCA student at Amity University Lucknow, interested in technology, AI, business and community service.</p>
+    <p class="loc">Lucknow, Uttar Pradesh, India</p>
+    <div class="btns">
+      <a class="btn main" href="https://mail.google.com/mail/?view=cm&fs=1&to=mohdsahafk@gmail.com&su=Hello%20Sahaf" target="_blank" rel="noopener">Email me</a>
+      <a class="btn alt" href="https://www.linkedin.com/in/mohd-sahafkhan-82b8b1379" target="_blank" rel="noopener">View LinkedIn</a>
+    </div>
+  </header>
+
+  <section class="about" id="about">
+    <h2>About me</h2>
+    <p>I am a BCA student at Amity University Lucknow with a strong interest in technology, artificial intelligence and community service. I enjoy learning new skills, working in teams and contributing to meaningful projects.</p>
+    <p>I have taken part in community outreach through volunteer work, and I am currently gaining practical experience as a Community-Based Educational Volunteer Intern. These experiences have helped me build communication, teamwork, leadership and problem-solving skills.</p>
+    <p>I am eager to learn, grow and connect with professionals while exploring opportunities in technology, business and social impact.</p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="entry">
+      <div class="when">June 2026 – Present</div>
+      <div>
+        <h3>Community-Based Educational Volunteer Intern</h3>
+        <p class="org">Anonymous Hope Foundation</p>
+        <p>Selected as an on-field volunteer. I assist with educational and awareness sessions, community outreach programs, interactive learning activities, workshops, field visits and participant engagement, working with the team to support education in local communities.</p>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="when">August 2021 – November 2021<br>Lucknow</div>
+      <div>
+        <h3>Community Volunteer</h3>
+        <p class="org">E'timaad Foundation</p>
+        <p>Supported donation and outreach campaigns by helping distribute food, clothes and essential items to people in need. I also ran recreational activities with children, coordinated with other volunteers, supported logistics and documented the work through photography.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <ul class="edu">
+      <li><b>Amity University, Lucknow</b><br>BCA, Computer Science · August 2025 – June 2028 (pursuing)</li>
+      <li><b>Lucknow Public School</b><br>Senior Secondary, Business/Commerce · March 2024 – April 2025</li>
+      <li><b>The Millennium School</b><br>Secondary School · June 2018 – September 2021</li>
+      <li><b>City Montessori School, Lucknow</b><br>Middle School · January 2013 – May 2017</li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="tags top">
+      <li>Photography</li><li>Event Coordination</li><li>Community Service</li>
+    </ul>
+    <p class="sub">Also developing</p>
+    <ul class="tags">
+      <li>Communication</li><li>Teamwork</li><li>Leadership</li><li>Problem Solving</li><li>Logistics Support</li><li>Learning new technology</li>
+    </ul>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Get in touch</h2>
+    <p>I am open to learning opportunities, internships and conversations about technology, business and social impact.</p>
+    <p><a href="https://mail.google.com/mail/?view=cm&fs=1&to=mohdsahafk@gmail.com&su=Hello%20Sahaf" target="_blank" rel="noopener">mohdsahafk@gmail.com</a></p>
+    <p><a href="https://www.linkedin.com/in/mohd-sahafkhan-82b8b1379" target="_blank" rel="noopener">linkedin.com/in/mohd-sahafkhan-82b8b1379</a></p>
+  </section>
+
+  <footer>© Mohd Sahaf Khan</footer>
+</div>
+</body>
+</html>
